@@ -4,6 +4,10 @@ A read-only security check for Windows PCs, explained in plain English.
 
 **Status: early development.** Not ready to be relied on for security decisions.
 
+<img width="1180" height="710" alt="Wardlight window with sample data" src="https://github.com/user-attachments/assets/fcfb796a-394e-4f20-a186-e1cc9dd1b4d1" />
+
+*Sample data.*
+
 ## What it does
 
 - Reads the list of installed applications.
